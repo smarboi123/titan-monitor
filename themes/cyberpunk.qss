@@ -1,0 +1,194 @@
+/* TITAN MONITOR — Cyberpunk Theme */
+QMainWindow, QWidget#CentralRoot {
+    background-color: #0B0C16;
+    color: #F1F5FF;
+    font-family: "Inter", "Segoe UI", "Ubuntu", sans-serif;
+    font-size: 13px;
+}
+QWidget#Sidebar {
+    background-color: #111326;
+    border-right: 1px solid #312E6B;
+}
+QLabel#BrandTitle {
+    color: #00E5FF;
+    font-size: 16px;
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+QLabel#BrandSubtitle {
+    color: #B84DFF;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+}
+QPushButton.NavButton {
+    background-color: transparent;
+    color: #9BA4D0;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    padding: 9px 14px;
+    text-align: left;
+    font-weight: 600;
+}
+QPushButton.NavButton:hover {
+    background-color: #1A1D3A;
+    color: #F1F5FF;
+    border: 1px solid #3A367A;
+}
+QPushButton.NavButton[active="true"] {
+    background-color: #211A45;
+    color: #00E5FF;
+    border: 1px solid #B84DFF;
+}
+QWidget#TopBar {
+    background-color: #111326;
+    border-bottom: 1px solid #312E6B;
+}
+QFrame.TitanCard {
+    background-color: #161932;
+    border: 1px solid #312E6B;
+    border-radius: 12px;
+}
+QFrame.TitanCard:hover {
+    border: 1px solid #B84DFF;
+}
+QLabel.CardTitle {
+    color: #F1F5FF;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+}
+QLabel.MutedLabel {
+    color: #9BA4D0;
+    font-size: 12px;
+}
+QLabel.MetricValue {
+    color: #F1F5FF;
+    font-weight: 700;
+    font-size: 13px;
+}
+QLabel.AccentValue {
+    color: #00E5FF;
+    font-weight: 800;
+    font-size: 15px;
+}
+QLabel.StatusBadge {
+    background-color: #1E2246;
+    color: #00E5FF;
+    border: 1px solid #B84DFF;
+    border-radius: 6px;
+    padding: 3px 8px;
+    font-size: 11px;
+    font-weight: 700;
+}
+QPushButton {
+    background-color: #1C2040;
+    color: #F1F5FF;
+    border: 1px solid #312E6B;
+    border-radius: 7px;
+    padding: 6px 12px;
+    font-weight: 600;
+}
+QPushButton:hover {
+    border-color: #B84DFF;
+    background-color: #242952;
+}
+QPushButton:pressed {
+    background-color: #B84DFF;
+    color: #0B0C16;
+}
+QPushButton.PrimaryBtn {
+    background-color: #B84DFF;
+    color: #FFFFFF;
+    border: 1px solid #FF2EC4;
+}
+QPushButton.PrimaryBtn:hover {
+    background-color: #C76AFF;
+}
+QComboBox, QLineEdit, QSpinBox {
+    background-color: #1C2040;
+    color: #F1F5FF;
+    border: 1px solid #312E6B;
+    border-radius: 6px;
+    padding: 5px 10px;
+}
+QComboBox:hover, QLineEdit:focus {
+    border-color: #00E5FF;
+}
+QComboBox QAbstractItemView {
+    background-color: #161932;
+    color: #F1F5FF;
+    selection-background-color: #B84DFF;
+    border: 1px solid #312E6B;
+}
+QTableWidget {
+    background-color: #12142A;
+    alternate-background-color: #161932;
+    color: #F1F5FF;
+    gridline-color: #262452;
+    border: 1px solid #312E6B;
+    border-radius: 8px;
+    selection-background-color: #362266;
+}
+QHeaderView::section {
+    background-color: #181B36;
+    color: #00E5FF;
+    border: none;
+    border-bottom: 1px solid #312E6B;
+    padding: 6px 8px;
+    font-weight: 700;
+}
+QTabWidget::pane {
+    border: 1px solid #312E6B;
+    border-radius: 8px;
+    background-color: #12142A;
+}
+QTabBar::tab {
+    background-color: #161932;
+    color: #9BA4D0;
+    padding: 7px 14px;
+    border: 1px solid #312E6B;
+    border-bottom: none;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    margin-right: 3px;
+    font-weight: 600;
+}
+QTabBar::tab:selected {
+    background-color: #211A45;
+    color: #00E5FF;
+    border-color: #B84DFF;
+}
+QScrollArea {
+    border: none;
+    background: transparent;
+}
+QScrollBar:vertical {
+    background: #0B0C16;
+    width: 8px;
+    border-radius: 4px;
+}
+QScrollBar::handle:vertical {
+    background: #312E6B;
+    border-radius: 4px;
+    min-height: 24px;
+}
+QScrollBar::handle:vertical:hover {
+    background: #B84DFF;
+}
+QCheckBox {
+    color: #F1F5FF;
+    spacing: 8px;
+}
+QSlider::groove:horizontal {
+    height: 6px;
+    background: #1C2040;
+    border-radius: 3px;
+}
+QSlider::handle:horizontal {
+    width: 14px;
+    height: 14px;
+    margin: -4px 0;
+    border-radius: 7px;
+    background: #B84DFF;
+}
